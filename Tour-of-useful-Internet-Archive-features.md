@@ -59,7 +59,9 @@ Anybody can upload stuff.
 
 You can only put general uploads into the various Community Collections for different types of media, but because of that those collections are evidently not only used for "open source" or whatever else the label might say.
 
-At a certain point in time they disabled surfacing such collections through the regular search.  Of course you can still find whatever is indexed through regular web search engines:
+At a certain point in time they disabled surfacing such collections through the regular search.  Of course you can still find whatever is indexed through regular web search engines. 
+
+On common web search engines (google, duckduckgo, bing, etc.):
 
 ```
 site:archive.org "Your search here"
