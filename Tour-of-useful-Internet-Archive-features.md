@@ -21,7 +21,7 @@ However if you replace everything after a `/` in part of the path with a `*`,
 https://web.archive.org/web/*/https://www.yahoo.com/tech/*
 ```
 
-you get taken to a page that shows a list of all of the archived URLs that start with that path, up to a limit of 10000.
+you are taken to a page that shows a list of all of the archived URLs that start with that path, up to a limit of 10000.
 
 This page provides a filter box, on the right just above the listing, where you can add further space separated text strings to filter within the up-to-10000 URLs shown in the page.
 
