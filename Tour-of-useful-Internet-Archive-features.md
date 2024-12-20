@@ -2,7 +2,7 @@ The Internet Archive in general and its Wayback Machine in particular are very c
 
 **1. The Wayback Machine lets you search by filename within a site**
 
-The normal Wayback Machine URL for an archived page, which takes you to the page with the calendars to select a date, is `https://web.archive.org/web/*/` followed by the address of the original page. For instance, a archives of:
+The normal Wayback Machine URL for an archived page, which takes you to the page with the calendars to select a date, is `https://web.archive.org/web/*/` followed by the address of the original page. For instance, archives of:
 
 ```
 https://www.yahoo.com/tech/two-early-unreal-games-are-now-permanently-free-via-the-internet-archive-190501047.html
@@ -36,7 +36,8 @@ Leaving out the `/*` or the date in the Wayback Machine URL, so in other words `
 
 Start from the original page for an item in the archive.
 
-- For instance: https://archive.org/details/Slackware_Linux_3.0_Walnut_Creek_October_1995
+- For instance: 
+https://archive.org/details/Slackware_Linux_3.0_Walnut_Creek_October_1995
 
 You click "SHOW ALL" in the "DOWNLOAD OPTIONS" box on the right to go to a page with the available file downloads for the item. 
 
